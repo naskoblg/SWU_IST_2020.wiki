@@ -5,13 +5,13 @@ Please check other [Pages](Pages)
 
 Useful commands that we was using in Security class:
 
-##Windows Specific
+## Windows Specific
 
 Check if host is alive using [Ping](Ping)
 
 Check connections on the host using [Netstat](Netstat)
 
-##Linux Specific
+## Linux Specific
 
 Scan remote host for open ports using [nmap](nmap)
 
