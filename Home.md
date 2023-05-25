@@ -13,6 +13,8 @@ Troubleshoot connection issues using [Traceroute](Tracert-Windows)
 
 Check connections on the host using [Netstat](Netstat)
 
+Find IP address using [nslookup](Nslooup)
+
 Get current established connections using [Powershell Get-NetTCPConnection](powershell_established_connections)
 
 Scan computer network for open port with [Advanced port scanner](AdvancedPortScanner)
