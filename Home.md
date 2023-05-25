@@ -3,7 +3,7 @@ Welcome to the SWU_IST_2020 wiki!
 
 Please check other [Pages](Pages)
 
-Useful commands that we was using in Security class:
+### Useful commands that we was using in Security class:
 
 ## Windows Specific
 
