@@ -5,5 +5,4 @@ Get-NetTCPConnection -State Established
 ```
 
 
-Example run
-![image](https://github.com/naskoblg/SWU_IST_2020/assets/11149110/7f41189a-da09-446c-8091-0706d6340bd2)
+![image](https://github.com/naskoblg/SWU_IST_2020/assets/11149110/84154d48-9f59-4a2f-be04-99d42aacea58)
