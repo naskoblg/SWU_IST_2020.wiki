@@ -9,6 +9,8 @@ Please check other [Pages](Pages)
 
 Check if host is alive using [Ping](Ping)
 
+Troubleshoot connection issues using [Traceroute](Tracert-Windows)
+
 Check connections on the host using [Netstat](Netstat)
 
 Get current established connections using [Powershell Get-NetTCPConnection](powershell_established_connections)
