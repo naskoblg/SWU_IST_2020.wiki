@@ -16,3 +16,5 @@ Check connections on the host using [Netstat](Netstat)
 Scan remote host for open ports using [nmap](nmap)
 
 Check if remote port is open using [netcat](netcat)
+
+Start local http server using [python](python http)
