@@ -11,6 +11,8 @@ Check if host is alive using [Ping](Ping)
 
 Check connections on the host using [Netstat](Netstat)
 
+Get current established connections using [Powershell Get-NetTCPConnection](powershell_established_connections)
+
 ## Linux Specific
 
 Scan remote host for open ports using [nmap](nmap)
