@@ -15,6 +15,8 @@ Check connections on the host using [Netstat](Netstat)
 
 Get current established connections using [Powershell Get-NetTCPConnection](powershell_established_connections)
 
+Scan computer network for open port with [Advanced port scanner](AdvancedPortScanner)
+
 ## Linux Specific
 
 Scan remote host for open ports using [nmap](nmap)
