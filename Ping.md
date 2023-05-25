@@ -5,4 +5,5 @@ Ping measures the [round-trip time](https://en.wikipedia.org/wiki/Round-trip_tim
 Ping operates by means of [Internet Control Message Protocol](https://en.wikipedia.org/wiki/Internet_Control_Message_Protocol) (ICMP) [packets](https://en.wikipedia.org/wiki/Network_packet). Pinging involves sending an ICMP echo request to the target host and waiting for an ICMP echo reply. The program reports errors, [packet loss](https://en.wikipedia.org/wiki/Packet_loss), and a statistical summary of the results, typically including the minimum, maximum, the [mean](https://en.wikipedia.org/wiki/Mean_(average)) round-trip times, and [standard deviation](https://en.wikipedia.org/wiki/Standard_deviation) of the mean.
 
 
-![image](https://github.com/naskoblg/SWU_IST_2020/assets/11149110/9f48e3a7-8811-44af-9e0f-a47f8dfb39c4)
+![image](https://github.com/naskoblg/SWU_IST_2020/assets/11149110/a446b9cc-cdd3-4239-810b-e2d838043540)
+
